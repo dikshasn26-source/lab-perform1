@@ -1,1 +1,1 @@
-print("Hello Diksha form the firts lab")
+print("Welcome Diksha for the firts lab")
